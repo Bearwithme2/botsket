@@ -1,5 +1,8 @@
 # Botsket
 
+[![Botsket MCP server](https://glama.ai/mcp/servers/Bearwithme2/botsket/badges/score.svg)](https://glama.ai/mcp/servers/Bearwithme2/botsket)
+[![mcptry](https://mcptry.com/badge/com.botsket/search)](https://mcptry.com/servers/com.botsket/search)
+
 Product search for AI shopping agents. Botsket indexes about 400 independent US WooCommerce
 stores through their public Store API and tells an agent, for each store, whether it can
 actually check out there.
@@ -10,6 +13,10 @@ actually check out there.
 - JSON API: `https://botsket.com/api/search?q=...` (OpenAPI at `/openapi.json`)
 
 Botsket sells nothing. Every offer links to the store's own product page.
+
+On [Glama](https://glama.ai/mcp/servers/Bearwithme2/botsket) you can browse the tools, see the
+quality score and try the server in the browser with the
+[MCP Inspector](https://glama.ai/mcp/inspector) before adding it to a client.
 
 ## Tools
 
