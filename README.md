@@ -57,7 +57,11 @@ Python 3.12+.
 pip install -e .
 botsket --db botsket.db crawl data/stores-us.txt   # polite: 3 s between requests per store
 botsket --db botsket.db serve --port 8720           # site, JSON API and /mcp
+botsket --db botsket.db stdio                       # the MCP tools over stdio instead
 ```
+
+The Dockerfile runs `botsket stdio` with an empty index in `/data`, which is enough to list
+the tools: `docker build -t botsket . && docker run -i --rm botsket`.
 
 The crawler identifies itself as `BotsketBot` and honours robots.txt. Tests are end-to-end
 against fixture stores: `pip install -e .[dev] && pytest`.

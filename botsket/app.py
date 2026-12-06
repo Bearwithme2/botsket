@@ -497,6 +497,27 @@ def _bool(value: str | None, default: bool) -> bool:
 
 
 def build(db_path: str, site: str, salt: str = "", own_ips: set[str] | None = None) -> ASGIApp:
+    server, core = assemble(db_path, site, salt, own_ips)
+    app = server.streamable_http_app(
+        stateless_http=True,
+        json_response=True,
+        # A public, read-only server reached through Caddy under its real host name, so the
+        # localhost-only DNS-rebinding guard does not apply.
+        transport_security=TransportSecuritySettings(enable_dns_rebinding_protection=False),
+    )
+
+    async def not_found(scope: Scope, receive: Receive, send: Send) -> None:
+        response = HTMLResponse(pages.not_found(core.site, scope["path"]), 404)
+        await response(scope, receive, send)
+
+    app.router.default = not_found
+    return HitLog(app, core)
+
+
+def assemble(
+    db_path: str, site: str, salt: str = "", own_ips: set[str] | None = None
+) -> tuple[MCPServer[Any], App]:
+    """The MCP server with its tools and the site's routes, before a transport is chosen."""
     core = App(db_path, site, salt, own_ips or set())
     server: MCPServer[Any] = MCPServer(
         name="botsket",
@@ -805,20 +826,7 @@ def build(db_path: str, site: str, salt: str = "", own_ips: set[str] | None = No
         # Public key that proves to the MCP Registry we own the domain (com.botsket/*).
         return PlainTextResponse((static / "mcp-registry-auth").read_text(encoding="utf-8"))
 
-    app = server.streamable_http_app(
-        stateless_http=True,
-        json_response=True,
-        # A public, read-only server reached through Caddy under its real host name, so the
-        # localhost-only DNS-rebinding guard does not apply.
-        transport_security=TransportSecuritySettings(enable_dns_rebinding_protection=False),
-    )
-
-    async def not_found(scope: Scope, receive: Receive, send: Send) -> None:
-        response = HTMLResponse(pages.not_found(core.site, scope["path"]), 404)
-        await response(scope, receive, send)
-
-    app.router.default = not_found
-    return HitLog(app, core)
+    return server, core
 
 
 def llms(site: str, stores: int, products: int, crawled: str | None) -> str:
@@ -938,6 +946,14 @@ def openapi_spec(site: str) -> dict[str, Any]:
             },
         },
     }
+
+
+def stdio(db_path: str, site: str) -> None:
+    """The same tools over stdio, for clients and directories that start the server themselves.
+    Nothing is logged: the usage records come from the HTTP middleware only."""
+    Path(db_path).parent.mkdir(parents=True, exist_ok=True)
+    server, _ = assemble(db_path, site)
+    server.run("stdio")
 
 
 def serve(db_path: str, site: str, host: str, port: int, salt: str, own_ips: set[str]) -> None:

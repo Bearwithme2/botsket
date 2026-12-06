@@ -19,7 +19,7 @@ from typing import Any
 
 import httpx
 import pytest
-from mcp import Client
+from mcp import Client, StdioServerParameters
 
 from tests.e2e.fixture_stores import FakeStore, product
 
@@ -577,6 +577,23 @@ def test_backup_copies_the_usage_records_and_deletes_old_copies(world: World) ->
     # Twice on one day: the day's copy is replaced, not doubled.
     cli(world.env, "backup-hits", str(backups))
     assert len(list(backups.iterdir())) == 1
+
+
+def test_stdio_serves_the_same_tools_from_the_index(world: World) -> None:
+    # Directories such as Glama start the server in a container and talk to it over stdio.
+    params = StdioServerParameters(
+        command=sys.executable, args=["-m", "botsket", "stdio"], env=world.env
+    )
+
+    async def run() -> None:
+        async with Client(params) as client:
+            listed = (await client.list_tools()).tools
+            assert {t.name for t in listed} == {"search_products", "get_offer", "get_store"}
+            result = await client.call_tool("get_store", {"domain": world.wax.domain})
+            assert not result.is_error
+            assert world.wax.domain in str(result.structured_content)
+
+    asyncio.run(run())
 
 
 def test_forget_removes_a_store(world: World) -> None:

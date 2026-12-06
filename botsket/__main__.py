@@ -188,6 +188,8 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--host", default="127.0.0.1")
     p.add_argument("--port", type=int, default=8720)
 
+    sub.add_parser("stdio", help="run the MCP server over stdio instead of HTTP")
+
     p = sub.add_parser("report", help="usage by week, our own traffic left out")
     p.add_argument("--weeks", type=int, default=8)
 
@@ -218,6 +220,11 @@ def main(argv: list[str] | None = None) -> int:
             os.environ.get("BOTSKET_SALT", ""),
             own,
         )
+        return 0
+    if args.cmd == "stdio":
+        from botsket.app import stdio
+
+        stdio(args.db, os.environ.get("BOTSKET_SITE", "https://botsket.com"))
         return 0
     if args.cmd == "report":
         return report(args.db, args.weeks)
