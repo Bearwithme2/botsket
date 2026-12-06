@@ -1,0 +1,224 @@
+host,platform,products,access,blocked_agents,checkout,checkout_problems,checkout_friction,schema_missing,checked_at
+3fulgear.com,WooCommerce,16,partly blocked,"GPTBot, Googlebot, bingbot, meta-externalagent",cannot finish,Open checkout: bot challenge on the checkout page,,"offers.price, offers.priceCurrency",2026-10-30 09:49 UTC
+aandjtoys.com,WooCommerce,44,partly blocked,"GPTBot, ClaudeBot, Amazonbot",cannot finish,CAPTCHA on checkout: reCAPTCHA widget shown on the checkout page,,"offers.price, offers.priceCurrency",2026-10-30 09:49 UTC
+angstadtarms.com,WooCommerce,52,partly blocked,"ChatGPT-User, GPTBot, ClaudeBot, PerplexityBot, Amazonbot",cannot finish,Open checkout: bot challenge on the checkout page,,"offers.price, offers.priceCurrency",2026-10-30 09:51 UTC
+caagearup.com,WooCommerce,109,partly blocked,"Googlebot, meta-externalagent",cannot finish,CAPTCHA on checkout: reCAPTCHA widget shown on the checkout page,,,2026-10-30 09:58 UTC
+cabinetselect.com,WooCommerce,27328,partly blocked,"ChatGPT-User, OAI-SearchBot, GPTBot, Claude-User, Claude-SearchBot, ClaudeBot, Perplexity-User, PerplexityBot, Amazonbot, bingbot, meta-externalagent",cannot finish,Open homepage in a browser: bot challenge: 'Attention Required! | Cloudflare',,,2026-10-29 20:07 UTC
+cheapstairparts.com,WooCommerce,194,closed,"ChatGPT-User, OAI-SearchBot, GPTBot, Claude-User, Claude-SearchBot, ClaudeBot, Perplexity-User, PerplexityBot, Amazonbot, Googlebot, bingbot, meta-externalagent",cannot finish,Open homepage in a browser: bot challenge: 'Attention Required! | Cloudflare',,,2026-10-30 10:01 UTC
+customaquariums.com,WooCommerce,163,partly blocked,meta-externalagent,cannot finish,Open checkout: could not reach a checkout page from /checkout/ or the cart,,,2026-10-30 10:07 UTC
+customcages.com,WooCommerce,105,partly blocked,meta-externalagent,cannot finish,Open checkout: could not reach a checkout page from /checkout/ or the cart,,,2026-10-30 10:08 UTC
+easternjunglegym.com,WooCommerce,76,partly blocked,"ClaudeBot, Amazonbot",cannot finish,CAPTCHA on checkout: Cloudflare Turnstile widget shown on the checkout page,,sku or gtin,2026-10-30 10:11 UTC
+ezcomputers.com,WooCommerce,6,partly blocked,GPTBot,cannot finish,CAPTCHA on checkout: Cloudflare Turnstile widget shown on the checkout page,,sku or gtin,2026-10-30 10:17 UTC
+flintrehab.com,WooCommerce,23,partly blocked,ChatGPT-User,cannot finish,CAPTCHA on checkout: Cloudflare Turnstile widget shown on the checkout page,Cookie banner on checkout,,2026-10-30 10:20 UTC
+fnsharp.com,WooCommerce,10,partly blocked,"GPTBot, ClaudeBot, Amazonbot, meta-externalagent, Google-Extended, Applebot-Extended",cannot finish,Add to cart: bot challenge on the add-to-cart request,,,2026-10-30 10:21 UTC
+g45papers.com,WooCommerce,186,partly blocked,"ClaudeBot, Amazonbot, meta-externalagent",cannot finish,CAPTCHA on checkout: reCAPTCHA widget shown on the checkout page,,"name, image, description, sku or gtin, offers.price, offers.priceCurrency, offers.availability",2026-10-30 10:23 UTC
+greenmountaingrills.com,WooCommerce,137,partly blocked,"GPTBot, ClaudeBot, Amazonbot",cannot finish,CAPTCHA on checkout: Cloudflare Turnstile widget shown on the checkout page,"Card form reachable, Cookie banner on checkout","name, image, description, sku or gtin, offers.price, offers.priceCurrency, offers.availability",2026-10-30 10:26 UTC
+harvardpower.com,WooCommerce,472,partly blocked,"GPTBot, ClaudeBot, Amazonbot, meta-externalagent, Google-Extended, Applebot-Extended",cannot finish,Open checkout: could not reach a checkout page from /checkout/ or the cart,,"offers.price, offers.priceCurrency",2026-10-29 20:17 UTC
+mygemologist.com,WooCommerce,48,partly blocked,"GPTBot, Googlebot, bingbot, meta-externalagent",cannot finish,Open checkout: could not reach a checkout page from /checkout/ or the cart,,,2026-10-30 10:33 UTC
+postercompliance.com,WooCommerce,6,partly blocked,"GPTBot, ClaudeBot, Amazonbot",cannot finish,CAPTCHA on checkout: Cloudflare Turnstile widget shown on the checkout page,,description,2026-10-30 10:35 UTC
+runtalnorthamerica.com,WooCommerce,26,partly blocked,"ChatGPT-User, OAI-SearchBot, GPTBot, Perplexity-User, PerplexityBot, Amazonbot, Googlebot, bingbot, meta-externalagent",cannot finish,Open checkout: bot challenge on the checkout page,,,2026-10-30 10:44 UTC
+sapphirestudiosdesign.com,WooCommerce,889,partly blocked,"ClaudeBot, Googlebot, meta-externalagent",cannot finish,Open checkout: could not reach a checkout page from /checkout/ or the cart,,"description, offers.price, offers.priceCurrency",2026-10-29 20:09 UTC
+sequential.com,WooCommerce,75,partly blocked,ClaudeBot,cannot finish,CAPTCHA on checkout: Cloudflare Turnstile widget shown on the checkout page,Cookie banner on checkout,,2026-10-30 10:45 UTC
+sewsweetness.com,WooCommerce,495,partly blocked,"ChatGPT-User, GPTBot, Claude-SearchBot, ClaudeBot, Amazonbot, Googlebot, meta-externalagent, Google-Extended",cannot finish,CAPTCHA on checkout: reCAPTCHA widget shown on the checkout page,Popups on checkout,"offers.price, offers.priceCurrency",2026-10-30 00:38 UTC
+skedco.com,WooCommerce,128,partly blocked,"GPTBot, bingbot",cannot finish,CAPTCHA on checkout: Cloudflare Turnstile widget shown on the checkout page,Popups on checkout,,2026-10-30 10:47 UTC
+thegoldenrod.com,WooCommerce,1,partly blocked,"GPTBot, ClaudeBot, Amazonbot, meta-externalagent, Google-Extended, Applebot-Extended",cannot finish,CAPTCHA on checkout: reCAPTCHA widget shown on the checkout page,,,2026-10-30 10:56 UTC
+thinklucid.com,WooCommerce,159,partly blocked,bingbot,cannot finish,Guest checkout: checkout requires an account,"Payment methods shown, Card form reachable, Cookie banner on checkout",,2026-10-30 11:01 UTC
+tricksupply.com,WooCommerce,18994,partly blocked,"GPTBot, ClaudeBot, Amazonbot",cannot finish,Open checkout: bot challenge on the checkout page,,,2026-10-30 00:37 UTC
+undergroundreptiles.com,WooCommerce,543,closed,"ChatGPT-User, OAI-SearchBot, GPTBot, Claude-User, Claude-SearchBot, ClaudeBot, Perplexity-User, PerplexityBot, Amazonbot, Googlebot, bingbot, meta-externalagent",cannot finish,Open homepage in a browser: bot challenge: 'Attention Required! | Cloudflare',,,2026-10-29 20:12 UTC
+yorkbarbell.com,WooCommerce,247,partly blocked,ClaudeBot,cannot finish,CAPTCHA on checkout: Cloudflare Turnstile widget shown on the checkout page,Cookie banner on checkout,,2026-10-30 00:37 UTC
+1791gunleather.com,WooCommerce,15,open,,cannot finish,Add to cart: no clickable add-to-cart button found,Add to cart by link,"name, image, description, sku or gtin, offers.price, offers.priceCurrency, offers.availability",2026-10-30 09:48 UTC
+3dsets.com,WooCommerce,80,open,,cannot finish,CAPTCHA on checkout: Cloudflare Turnstile widget shown on the checkout page,Popups on checkout,,2026-10-30 09:49 UTC
+aprilsoderstrom.com,WooCommerce,188,open,,cannot finish,Open checkout: could not reach a checkout page from /checkout/ or the cart,,,2026-10-30 09:54 UTC
+automotivetestsolutions.com,WooCommerce,103,open,,cannot finish,CAPTCHA on checkout: reCAPTCHA widget shown on the checkout page,Popups on checkout,"offers.price, offers.priceCurrency",2026-10-30 09:55 UTC
+axisarmsonline.com,WooCommerce,67,open,,cannot finish,CAPTCHA on checkout: reCAPTCHA widget shown on the checkout page,,,2026-10-30 09:55 UTC
+bicbugs.com,WooCommerce,416,open,,cannot finish,CAPTCHA on checkout: reCAPTCHA widget shown on the checkout page,,,2026-10-29 20:26 UTC
+bugsincyberspace.com,WooCommerce,84,open,,cannot finish,Open checkout: could not reach a checkout page from /checkout/ or the cart,,,2026-10-30 09:58 UTC
+candlewic.com,WooCommerce,298,open,,cannot finish,Open checkout: bot challenge on the checkout page,,image,2026-10-29 20:12 UTC
+catoma.com,WooCommerce,22,open,,cannot finish,Open checkout: could not reach a checkout page from /checkout/ or the cart,,"name, image, description, sku or gtin, offers.price, offers.priceCurrency, offers.availability",2026-10-30 10:00 UTC
+chefstemp.com,WooCommerce,11,open,,cannot finish,CAPTCHA on checkout: Cloudflare Turnstile widget shown on the checkout page,,sku or gtin,2026-10-30 10:02 UTC
+cmcholsters.com,WooCommerce,11,open,,cannot finish,Open checkout: could not reach a checkout page from /checkout/ or the cart,,,2026-10-30 10:03 UTC
+cme-pro.com,WooCommerce,40,open,,cannot finish,Open checkout: could not reach a checkout page from /checkout/ or the cart,,,2026-10-30 10:04 UTC
+collectaconusa.com,WooCommerce,1,open,,cannot finish,CAPTCHA on checkout: Cloudflare Turnstile widget shown on the checkout page,Cookie banner on checkout,"image, description",2026-10-30 10:04 UTC
+detwilermarket.com,WooCommerce,1,open,,cannot finish,CAPTCHA on checkout: Cloudflare Turnstile widget shown on the checkout page,"Card form reachable, Cookie banner on checkout",,2026-10-30 10:09 UTC
+dirtybirdusa.com,WooCommerce,73,open,,cannot finish,CAPTCHA on checkout: Cloudflare Turnstile widget shown on the checkout page,,,2026-10-30 10:09 UTC
+eastonarchery.com,WooCommerce,92,open,,cannot finish,CAPTCHA on checkout: hCaptcha widget shown on the checkout page,"Cookie banner on checkout, Popups on checkout","name, image, description, sku or gtin, offers.price, offers.priceCurrency, offers.availability",2026-10-30 10:12 UTC
+easybadges.com,WooCommerce,1117,open,,cannot finish,CAPTCHA on checkout: reCAPTCHA widget shown on the checkout page,Card form reachable,,2026-10-30 00:37 UTC
+elitewheelwarehouse.com,WooCommerce,87,open,,cannot finish,Open checkout: could not reach a checkout page from /checkout/ or the cart,,"name, image, description, sku or gtin, offers.price, offers.priceCurrency, offers.availability",2026-10-30 10:13 UTC
+fireboard.com,WooCommerce,50,open,,cannot finish,Open checkout: could not reach a checkout page from /checkout/ or the cart,,"offers.price, offers.priceCurrency, offers.availability",2026-10-30 10:20 UTC
+good-drills.com,WooCommerce,23,open,,cannot finish,CAPTCHA on checkout: Cloudflare Turnstile widget shown on the checkout page,,description,2026-10-30 10:24 UTC
+gr-research.com,WooCommerce,108,open,,cannot finish,Open checkout: could not reach a checkout page from /checkout/ or the cart,,,2026-10-30 10:25 UTC
+maplesystems.com,WooCommerce,531,open,,cannot finish,Open checkout: bot challenge on the checkout page,,"offers.price, offers.priceCurrency",2026-10-29 20:13 UTC
+nalgene.com,WooCommerce,31,open,,cannot finish,CAPTCHA on checkout: Cloudflare Turnstile widget shown on the checkout page,Popups on checkout,"offers.price, offers.priceCurrency",2026-10-30 10:34 UTC
+pergoladepot.com,WooCommerce,2156,open,,cannot finish,Cart kept between pages: checkout says the cart is empty; session or cookie handling drops the agent's cart,Add to cart by link,"sku or gtin, offers.price, offers.priceCurrency",2026-10-29 20:13 UTC
+porterandyork.com,WooCommerce,38,open,,cannot finish,"Cart accepted at checkout: checkout refused the cart (product needs options, a date or a subscription choice an agent cannot infer from the add-to-cart link)","Product 63346 refused at checkout, Product 63344 refused at checkout","name, image, description, sku or gtin, offers.price, offers.priceCurrency, offers.availability",2026-10-29 18:45 UTC
+rabbit-labs.com,WooCommerce,126,open,,cannot finish,CAPTCHA on checkout: Cloudflare Turnstile widget shown on the checkout page,Cookie banner on checkout,,2026-10-30 10:37 UTC
+raisedrightpets.com,WooCommerce,107,open,,cannot finish,Open checkout: could not reach a checkout page from /checkout/ or the cart,,description,2026-10-30 10:38 UTC
+rarebreedtriggers.com,WooCommerce,39,open,,cannot finish,Open checkout: could not reach a checkout page from /checkout/ or the cart,,,2026-10-30 10:39 UTC
+retroshooter.com,WooCommerce,23,open,,cannot finish,CAPTCHA on checkout: Cloudflare Turnstile widget shown on the checkout page,,"name, image, description, sku or gtin, offers.price, offers.priceCurrency, offers.availability",2026-10-30 10:40 UTC
+rhinoshelter.com,WooCommerce,14,open,,cannot finish,CAPTCHA on checkout: Cloudflare Turnstile widget shown on the checkout page,,"offers.price, offers.priceCurrency",2026-10-30 10:42 UTC
+rx-safety.com,WooCommerce,351,open,,cannot finish,Open checkout: could not reach a checkout page from /checkout/ or the cart,,"offers.price, offers.priceCurrency",2026-10-29 20:11 UTC
+rynmotors.com,WooCommerce,44,open,,cannot finish,CAPTCHA on checkout: Cloudflare Turnstile widget shown on the checkout page,,sku or gtin,2026-10-30 10:45 UTC
+snoozerpetproducts.com,WooCommerce,5,open,,cannot finish,CAPTCHA on checkout: reCAPTCHA widget shown on the checkout page,Popups on checkout,,2026-10-30 10:47 UTC
+starnursery.com,WooCommerce,742,open,,cannot finish,CAPTCHA on checkout: Cloudflare Turnstile widget shown on the checkout page,Cookie banner on checkout,,2026-10-29 20:28 UTC
+stealthkits.net,WooCommerce,7,open,,cannot finish,Open checkout: could not reach a checkout page from /checkout/ or the cart,,,2026-10-30 10:50 UTC
+stsk9.com,WooCommerce,7,open,,cannot finish,Open checkout: could not reach a checkout page from /checkout/ or the cart,,"name, image, description, sku or gtin, offers.price, offers.priceCurrency, offers.availability",2026-10-30 10:51 UTC
+superiortac.com,WooCommerce,62,open,,cannot finish,CAPTCHA on checkout: reCAPTCHA widget shown on the checkout page,,image,2026-10-30 10:52 UTC
+survive-a-storm.com,WooCommerce,23,open,,cannot finish,CAPTCHA on checkout: Cloudflare Turnstile widget shown on the checkout page,,"name, image, description, sku or gtin, offers.price, offers.priceCurrency, offers.availability",2026-10-30 10:53 UTC
+texastriggerusa.com,WooCommerce,66,open,,cannot finish,Open checkout: could not reach a checkout page from /checkout/ or the cart,,"name, image, description, sku or gtin, offers.price, offers.priceCurrency, offers.availability",2026-10-30 10:54 UTC
+thefifthtrooper.com,WooCommerce,2,open,,cannot finish,Open checkout: could not reach a checkout page from /checkout/ or the cart,,,2026-10-30 10:55 UTC
+therefinedfeline.com,WooCommerce,10,open,,cannot finish,CAPTCHA on checkout: Cloudflare Turnstile widget shown on the checkout page,,"description, sku or gtin, offers.price, offers.priceCurrency",2026-10-30 10:57 UTC
+theulufactory.com,WooCommerce,72,open,,cannot finish,Cart kept between pages: checkout says the cart is empty; session or cookie handling drops the agent's cart,Add to cart by link,,2026-10-30 10:59 UTC
+ugqoutdoor.com,WooCommerce,1,open,,cannot finish,CAPTCHA on checkout: reCAPTCHA widget shown on the checkout page,,"offers.price, offers.priceCurrency",2026-10-30 11:02 UTC
+weatherby.com,WooCommerce,59,open,,cannot finish,CAPTCHA on checkout: Cloudflare Turnstile widget shown on the checkout page,"Card form reachable, Popups on checkout",,2026-10-30 11:04 UTC
+witamats.com,WooCommerce,198,open,,cannot finish,Cart kept between pages: checkout says the cart is empty; session or cookie handling drops the agent's cart,Add to cart by link,description,2026-10-30 11:05 UTC
+www.barefootbuttons.com,WooCommerce,58,open,,cannot finish,"CAPTCHA on checkout: reCAPTCHA, hCaptcha present on the checkout page",,,2026-10-29 18:42 UTC
+antigravitybatteries.com,WooCommerce,85,partly blocked,"ChatGPT-User, OAI-SearchBot, GPTBot, ClaudeBot, Amazonbot, meta-externalagent",friction,,Popups on checkout,,2026-10-30 09:52 UTC
+bettersaferadio.com,WooCommerce,49,partly blocked,"GPTBot, ClaudeBot, meta-externalagent, Google-Extended",friction,,CAPTCHA on checkout,,2026-10-30 09:55 UTC
+bootybuilder.com,WooCommerce,49,partly blocked,meta-externalagent,friction,,"Payment methods shown, Card form reachable, Cookie banner on checkout","offers.price, offers.priceCurrency, offers.availability",2026-10-30 09:56 UTC
+breastpumps123.com,WooCommerce,55,partly blocked,bingbot,friction,,"Guest checkout, Payment methods shown, Card form reachable",,2026-10-30 09:57 UTC
+buypolymer80.com,WooCommerce,203,partly blocked,"GPTBot, meta-externalagent",friction,,Card form reachable,,2026-10-29 20:24 UTC
+catiospaces.com,WooCommerce,15,partly blocked,"GPTBot, ClaudeBot, PerplexityBot, Amazonbot, meta-externalagent",friction,,CAPTCHA on checkout,,2026-10-30 09:59 UTC
+chemicalsafety.com,WooCommerce,8,partly blocked,Amazonbot,friction,,"Guest checkout, CAPTCHA on checkout, Payment methods shown, Card form reachable, Cookie banner on checkout","image, description",2026-10-30 10:02 UTC
+dragonslayers.com,WooCommerce,19,partly blocked,"GPTBot, Googlebot, bingbot, meta-externalagent",friction,,"Guest checkout, Payment methods shown, Card form reachable","name, image, description, sku or gtin, offers.price, offers.priceCurrency, offers.availability",2026-10-30 10:11 UTC
+eagle-aluminum.com,WooCommerce,533,partly blocked,"GPTBot, ClaudeBot, Amazonbot",friction,,"CAPTCHA on checkout, Payment methods shown, Card form reachable, Cookie banner on checkout",,2026-10-29 20:13 UTC
+ecosmetics.com,WooCommerce,31012,partly blocked,ClaudeBot,friction,,"CAPTCHA on checkout, Cookie banner on checkout",,2026-10-29 20:07 UTC
+empiricallabs.com,WooCommerce,9,closed,"ChatGPT-User, OAI-SearchBot, GPTBot, Claude-User, Claude-SearchBot, ClaudeBot, Perplexity-User, PerplexityBot, Amazonbot, Googlebot, bingbot, meta-externalagent, Google-Extended, Applebot-Extended",friction,,"Payment methods shown, Card form reachable, Cookie banner on checkout, Popups on checkout","name, image, description, sku or gtin, offers.price, offers.priceCurrency, offers.availability",2026-10-30 10:15 UTC
+ferrofire.com,WooCommerce,9,partly blocked,Amazonbot,friction,,Card form reachable,,2026-10-30 10:19 UTC
+findpigtails.com,WooCommerce,4366,partly blocked,"Amazonbot, meta-externalagent",friction,,CAPTCHA on checkout,"offers.price, offers.priceCurrency",2026-10-29 20:09 UTC
+fluxdefense.com,WooCommerce,33,partly blocked,ClaudeBot,friction,,Cookie banner on checkout,,2026-10-30 10:21 UTC
+gwatneyperformance.com,WooCommerce,410,partly blocked,"ClaudeBot, Googlebot, meta-externalagent",friction,,CAPTCHA on checkout,,2026-10-29 20:10 UTC
+herobullion.com,WooCommerce,2075,partly blocked,"Googlebot, meta-externalagent",friction,,"CAPTCHA on checkout, Card form reachable",,2026-10-29 20:13 UTC
+hosatech.com,WooCommerce,263,partly blocked,ClaudeBot,friction,,"Payment methods shown, Card form reachable, Popups on checkout","description, offers.price, offers.priceCurrency",2026-10-29 20:21 UTC
+houseofmarbles.us,WooCommerce,449,partly blocked,"ClaudeBot, Googlebot, meta-externalagent",friction,,CAPTCHA on checkout,,2026-10-29 20:09 UTC
+iwi.us,WooCommerce,181,partly blocked,"GPTBot, ClaudeBot, Amazonbot, meta-externalagent, Google-Extended, Applebot-Extended",friction,,"CAPTCHA on checkout, Popups on checkout",,2026-10-30 10:31 UTC
+lithiumhub.com,WooCommerce,62,partly blocked,"GPTBot, ClaudeBot, Amazonbot, meta-externalagent, Google-Extended, Applebot-Extended",friction,,CAPTCHA on checkout,,2026-10-30 10:32 UTC
+medievalcollectibles.com,WooCommerce,10773,partly blocked,"ChatGPT-User, OAI-SearchBot, GPTBot, Claude-SearchBot, ClaudeBot, Perplexity-User, PerplexityBot, Amazonbot, Googlebot, bingbot, meta-externalagent",friction,,"Guest checkout, Payment methods shown, Card form reachable",,2026-10-29 20:08 UTC
+moserengineering.com,WooCommerce,951,partly blocked,"ClaudeBot, Googlebot, meta-externalagent",friction,,CAPTCHA on checkout,,2026-10-29 20:07 UTC
+primejackets.com,WooCommerce,19,partly blocked,"ChatGPT-User, GPTBot, Perplexity-User, PerplexityBot, Amazonbot, bingbot, meta-externalagent",friction,,CAPTCHA on checkout,,2026-10-30 10:36 UTC
+racetoolsdirect.com,WooCommerce,1655,partly blocked,"ClaudeBot, PerplexityBot, Googlebot, meta-externalagent",friction,,CAPTCHA on checkout,"offers.price, offers.priceCurrency",2026-10-29 20:14 UTC
+scratcheshappen.com,WooCommerce,14,partly blocked,"GPTBot, Googlebot, meta-externalagent",friction,,"CAPTCHA on checkout, Popups on checkout","description, offers.price, offers.priceCurrency",2026-10-30 10:45 UTC
+strat-o-matic.com,WooCommerce,1327,partly blocked,"GPTBot, ClaudeBot, Amazonbot, bingbot, meta-externalagent",friction,,"CAPTCHA on checkout, Payment methods shown, Popups on checkout",,2026-10-29 20:15 UTC
+throwflame.com,WooCommerce,10,partly blocked,ClaudeBot,friction,,Payment methods shown,"offers.price, offers.priceCurrency",2026-10-30 11:01 UTC
+trulyvictorian.info,WooCommerce,2,partly blocked,Amazonbot,friction,,"CAPTCHA on checkout, Payment methods shown",,2026-10-30 11:02 UTC
+ultrasabers.com,WooCommerce,493,partly blocked,"ChatGPT-User, GPTBot, Perplexity-User, PerplexityBot, Amazonbot, bingbot, meta-externalagent",friction,,Popups on checkout,"name, image, description, sku or gtin, offers.price, offers.priceCurrency, offers.availability",2026-10-29 20:14 UTC
+warriorrings.com,WooCommerce,3,partly blocked,ClaudeBot,friction,,CAPTCHA on checkout,description,2026-10-30 11:03 UTC
+woodywalls.com,WooCommerce,71,partly blocked,"GPTBot, ClaudeBot, Amazonbot",friction,,CAPTCHA on checkout,,2026-10-30 11:06 UTC
+acclima.com,WooCommerce,9,open,,friction,,"CAPTCHA on checkout, Cookie banner on checkout, Popups on checkout",sku or gtin,2026-10-30 09:50 UTC
+acmerevival.com,WooCommerce,5,open,,friction,,"CAPTCHA on checkout, Popups on checkout","name, image, description, sku or gtin, offers.price, offers.priceCurrency, offers.availability",2026-10-30 09:50 UTC
+albion-swords.com,WooCommerce,26,open,,friction,,CAPTCHA on checkout,description,2026-10-30 09:51 UTC
+algaebarn.com,WooCommerce,218,open,,friction,,CAPTCHA on checkout,"sku or gtin, offers.price, offers.priceCurrency",2026-10-29 20:22 UTC
+auntfannies.com,WooCommerce,3,open,,friction,,"Payment methods shown, Card form reachable, Popups on checkout","name, image, description, sku or gtin, offers.price, offers.priceCurrency, offers.availability",2026-10-30 09:54 UTC
+axepalace.com,WooCommerce,337,open,,friction,,CAPTCHA on checkout,,2026-10-29 20:12 UTC
+barrett.net,WooCommerce,264,open,,friction,,"CAPTCHA on checkout, Cookie banner on checkout",,2026-10-29 20:20 UTC
+blackgirlsunscreen.com,WooCommerce,16,open,,friction,,"CAPTCHA on checkout, Cookie banner on checkout","offers.price, offers.priceCurrency",2026-10-30 09:56 UTC
+blazysusan.com,WooCommerce,42,open,,friction,,"Card form reachable, Popups on checkout",,2026-10-30 09:56 UTC
+caseclub.com,WooCommerce,871,open,,friction,,"CAPTCHA on checkout, Card form reachable","offers.price, offers.priceCurrency",2026-10-29 20:09 UTC
+celiehair.com,WooCommerce,3,open,,friction,,CAPTCHA on checkout,"description, sku or gtin, offers.price, offers.priceCurrency",2026-10-30 10:01 UTC
+cpdgolf.com,WooCommerce,1,open,,friction,,Card form reachable,image,2026-10-30 10:06 UTC
+denverdoll.com,WooCommerce,2232,open,,friction,,"Add to cart by link, CAPTCHA on checkout",,2026-10-29 20:11 UTC
+discountsportsrings.com,WooCommerce,1822,open,,friction,,CAPTCHA on checkout,,2026-10-29 20:14 UTC
+discus.com,WooCommerce,136,open,,friction,,CAPTCHA on checkout,"description, offers.price, offers.priceCurrency",2026-10-30 10:10 UTC
+dmminisus.com,WooCommerce,1,open,,friction,,CAPTCHA on checkout,,2026-10-30 10:10 UTC
+eephusleague.com,WooCommerce,3,open,,friction,,Card form reachable,"name, image, description, sku or gtin, offers.price, offers.priceCurrency, offers.availability",2026-10-30 10:12 UTC
+farnorthcorp.com,WooCommerce,62,open,,friction,,CAPTCHA on checkout,"name, image, description, sku or gtin, offers.price, offers.priceCurrency, offers.availability",2026-10-30 10:18 UTC
+fnamerica.com,WooCommerce,47,open,,friction,,Cookie banner on checkout,,2026-10-30 10:21 UTC
+fonusmobile.com,WooCommerce,1,open,,friction,,"CAPTCHA on checkout, Popups on checkout",,2026-10-30 10:22 UTC
+freedommotors.com,WooCommerce,246,open,,friction,,"CAPTCHA on checkout, Payment methods shown, Card form reachable","description, offers.price, offers.priceCurrency",2026-10-29 20:22 UTC
+gentlemansguru.com,WooCommerce,156,open,,friction,,"CAPTCHA on checkout, Cookie banner on checkout, Popups on checkout",,2026-10-30 10:23 UTC
+grpliquidations.com,WooCommerce,57,open,,friction,,"CAPTCHA on checkout, Popups on checkout",,2026-10-30 10:28 UTC
+guerrilla-tactical.com,WooCommerce,44,open,,friction,,CAPTCHA on checkout,,2026-10-30 10:29 UTC
+hawkknifedesigns.com,WooCommerce,3,open,,friction,,CAPTCHA on checkout,,2026-10-30 10:29 UTC
+hushholsters.com,WooCommerce,10,open,,friction,,CAPTCHA on checkout,image,2026-10-30 10:30 UTC
+hyosilver.com,WooCommerce,771,open,,friction,,"Guest checkout, Payment methods shown, Card form reachable",,2026-10-29 20:10 UTC
+kaneny.com,WooCommerce,1,open,,friction,,CAPTCHA on checkout,,2026-10-30 10:31 UTC
+kolarivision.com,WooCommerce,256,open,,friction,,Popups on checkout,,2026-10-29 20:21 UTC
+offermanwoodshop.com,WooCommerce,24,open,,friction,,"CAPTCHA on checkout, Cookie banner on checkout",,2026-10-30 10:34 UTC
+onsitestorage.com,WooCommerce,10345,open,,friction,,"CAPTCHA on checkout, Payment methods shown, Card form reachable",,2026-10-29 20:09 UTC
+precisionpool.net,WooCommerce,80,open,,friction,,"CAPTCHA on checkout, Card form reachable",description,2026-10-30 10:35 UTC
+razor.com,WooCommerce,34,open,,friction,,"Guest checkout, Payment methods shown, Card form reachable, Cookie banner on checkout",description,2026-10-30 10:40 UTC
+rmadefense.com,WooCommerce,2,open,,friction,,CAPTCHA on checkout,,2026-10-30 10:42 UTC
+rossiusa.com,WooCommerce,94,open,,friction,,"CAPTCHA on checkout, Payment methods shown, Card form reachable, Popups on checkout",,2026-10-30 10:43 UTC
+rostmartin.com,WooCommerce,34,open,,friction,,"CAPTCHA on checkout, Card form reachable",,2026-10-30 10:43 UTC
+royalproducts.com,WooCommerce,2613,open,,friction,,CAPTCHA on checkout,"offers.price, offers.priceCurrency",2026-10-29 20:10 UTC
+sayodevices.com,WooCommerce,4,open,,friction,,Popups on checkout,,2026-10-30 10:45 UTC
+senko.com,WooCommerce,238,open,,friction,,"Guest checkout, Payment methods shown, Card form reachable, Cookie banner on checkout","name, image, description, sku or gtin, offers.price, offers.priceCurrency, offers.availability",2026-10-29 20:22 UTC
+shoeoutletpro.com,WooCommerce,1,open,,friction,,"Guest checkout, Payment methods shown, Card form reachable","name, image, description, sku or gtin, offers.price, offers.priceCurrency, offers.availability",2026-10-30 10:46 UTC
+shop.meowwolf.com,WooCommerce,194,open,,friction,,Card form reachable,,2026-10-30 10:46 UTC
+sofabaton.com,WooCommerce,8,open,,friction,,CAPTCHA on checkout,,2026-10-30 10:48 UTC
+speedtalkmobile.com,WooCommerce,11,open,,friction,,"CAPTCHA on checkout, Popups on checkout",,2026-10-30 10:48 UTC
+starquestshooterssupply.com,WooCommerce,2,open,,friction,,Card form reachable,"offers.price, offers.priceCurrency",2026-10-30 10:50 UTC
+stmtires.com,WooCommerce,15871,open,,friction,,"Payment methods shown, Card form reachable",,2026-10-29 20:08 UTC
+strapsco.com,WooCommerce,573,open,,friction,,CAPTCHA on checkout,,2026-10-29 20:12 UTC
+suzukimarine.com,WooCommerce,293,open,,friction,,"CAPTCHA on checkout, Cookie banner on checkout, Popups on checkout","image, description",2026-10-29 20:13 UTC
+swordis.com,WooCommerce,723,open,,friction,,CAPTCHA on checkout,,2026-10-29 20:12 UTC
+taurususa.com,WooCommerce,318,open,,friction,,"Payment methods shown, Card form reachable, Popups on checkout",,2026-10-29 20:12 UTC
+thebrickland.com,WooCommerce,538,open,,friction,,CAPTCHA on checkout,,2026-10-29 20:13 UTC
+theleathercity.com,WooCommerce,49,open,,friction,,CAPTCHA on checkout,,2026-10-30 10:56 UTC
+thesavvysurvivalist.com,WooCommerce,5,open,,friction,,CAPTCHA on checkout,,2026-10-30 10:57 UTC
+thetreecenter.com,WooCommerce,7,open,,friction,,CAPTCHA on checkout,description,2026-10-30 10:58 UTC
+thewatchmaker.com,WooCommerce,456,open,,friction,,CAPTCHA on checkout,,2026-10-29 20:07 UTC
+topdoghealth.com,WooCommerce,12,open,,friction,,Popups on checkout,"image, description, offers.price, offers.priceCurrency",2026-10-30 11:02 UTC
+upco.com,WooCommerce,3007,open,,friction,,"Guest checkout, Payment methods shown, Card form reachable","offers.price, offers.priceCurrency",2026-10-29 20:09 UTC
+vermontfreehand.com,WooCommerce,120,open,,friction,,"CAPTCHA on checkout, Popups on checkout",,2026-10-30 11:03 UTC
+wheelsamerica.com,WooCommerce,25211,open,,friction,,CAPTCHA on checkout,,2026-10-29 20:07 UTC
+wholesale-generators.com,WooCommerce,163,open,,friction,,"Add to cart by link, Popups on checkout",,2026-10-30 11:05 UTC
+wisementrading.com,WooCommerce,866,open,,friction,,Card form reachable,,2026-10-29 20:10 UTC
+www.offermanwoodshop.com,WooCommerce,24,open,,friction,,"CAPTCHA on checkout, Cookie banner on checkout",,2026-10-29 18:46 UTC
+yoyotricks.com,WooCommerce,25,open,,friction,,CAPTCHA on checkout,"offers.price, offers.priceCurrency",2026-10-30 11:06 UTC
+zoomed.com,WooCommerce,168,open,,friction,,"CAPTCHA on checkout, Popups on checkout",description,2026-10-30 11:07 UTC
+austrialpin.net,WooCommerce,10,partly blocked,"GPTBot, Googlebot, bingbot, meta-externalagent",clean,,,"name, image, description, sku or gtin, offers.price, offers.priceCurrency, offers.availability",2026-10-30 09:54 UTC
+mountainsweethoney.com,WooCommerce,172,partly blocked,"ChatGPT-User, GPTBot, Perplexity-User, PerplexityBot, Amazonbot, bingbot, meta-externalagent",clean,,,"name, image, description, sku or gtin, offers.price, offers.priceCurrency, offers.availability",2026-10-30 10:32 UTC
+restorationgames.com,WooCommerce,81,partly blocked,Amazonbot,clean,,,,2026-10-30 10:40 UTC
+apricotlanefarms.com,WooCommerce,6,open,,clean,,,"image, description",2026-10-30 09:52 UTC
+buywholesalecabinets.com,WooCommerce,15,open,,clean,,,,2026-10-30 09:58 UTC
+drreefsquarantinedfish.com,WooCommerce,474,open,,clean,,,,2026-10-29 20:15 UTC
+grozonecontrol.com,WooCommerce,40,open,,clean,,,,2026-10-30 10:27 UTC
+iheartdogs.com,WooCommerce,373,open,,clean,,,,2026-10-29 20:10 UTC
+nashvillewatch.com,WooCommerce,143,open,,clean,,,,2026-10-30 10:34 UTC
+pumpsformom.com,WooCommerce,39,open,,clean,,,,2026-10-30 10:36 UTC
+tag-connect.com,WooCommerce,165,open,,clean,,,,2026-10-30 10:54 UTC
+velocityammosales.com,WooCommerce,486,open,,clean,,,"offers.price, offers.priceCurrency",2026-10-29 20:14 UTC
+conexdepot.com,WooCommerce,,partly blocked,"ClaudeBot, Googlebot, meta-externalagent",not tested,,,,2026-10-30 10:05 UTC
+coreinnovationsinc.com,WooCommerce,91,partly blocked,Amazonbot,not tested,,,,2026-10-30 10:05 UTC
+ejuicedirect.com,Unknown,,unreachable,"ClaudeBot, PerplexityBot, Amazonbot, meta-externalagent",not tested,,,,2026-10-30 10:12 UTC
+extremecaraudio.com,WooCommerce,162,partly blocked,ClaudeBot,not tested,,,,2026-10-30 10:17 UTC
+ironageoffice.com,WooCommerce,57,partly blocked,"GPTBot, Amazonbot",not tested,,,,2026-10-30 10:30 UTC
+krturfgrass.com,WooCommerce,,partly blocked,"ChatGPT-User, OAI-SearchBot, GPTBot, ClaudeBot",not tested,,,,2026-10-30 10:31 UTC
+mitsuwa.com,WooCommerce,,partly blocked,"ChatGPT-User, OAI-SearchBot, GPTBot, ClaudeBot, meta-externalagent",not tested,,,,2026-10-30 10:32 UTC
+mitylite.com,WooCommerce,,partly blocked,"GPTBot, ClaudeBot, Amazonbot",not tested,,,,2026-10-30 10:32 UTC
+prioritygold.com,WooCommerce,,partly blocked,ClaudeBot,not tested,,,,2026-10-30 10:36 UTC
+proskatersplace.com,WooCommerce,566,partly blocked,ClaudeBot,not tested,,,,2026-10-29 20:12 UTC
+radialmagnet.com,Unknown,,unreachable,,not tested,,,,2026-10-29 20:19 UTC
+rt2arm.com,WooCommerce,,partly blocked,Amazonbot,not tested,,,,2026-10-30 10:44 UTC
+shop.allblacks.com,Unknown,,unreachable,,not tested,,,,2026-10-29 18:42 UTC
+sigma-guitars.com,WooCommerce,,partly blocked,"Perplexity-User, PerplexityBot, Amazonbot, Googlebot, bingbot, meta-externalagent",not tested,,,,2026-10-30 10:46 UTC
+smokingpaper.com,WooCommerce,195,partly blocked,ClaudeBot,not tested,,,,2026-10-30 10:47 UTC
+thortonchiptuning.com,WooCommerce,,closed,"ChatGPT-User, OAI-SearchBot, GPTBot, Claude-User, Claude-SearchBot, ClaudeBot, Perplexity-User, PerplexityBot, Amazonbot, Googlebot, bingbot, meta-externalagent",not tested,,,,2026-10-30 11:01 UTC
+titaniumoptix.com,Unknown,,partly blocked,"Amazonbot, Googlebot, bingbot, meta-externalagent",not tested,,,,2026-10-30 11:01 UTC
+weikav.com,WooCommerce,,partly blocked,"GPTBot, Googlebot, bingbot, meta-externalagent",not tested,,,,2026-10-30 11:04 UTC
+yayforyarn.com,WooCommerce,,partly blocked,"ChatGPT-User, GPTBot, Google-Extended",not tested,,,,2026-10-30 11:06 UTC
+aerotech.com,WooCommerce,122,open,,not tested,,,,2026-10-30 09:51 UTC
+alhannah.com,Unknown,,open,,not tested,,,,2026-10-29 20:07 UTC
+corecheminc.com,WooCommerce,124,open,,not tested,,,,2026-10-30 10:05 UTC
+downrightltd.com,WooCommerce,,open,,not tested,,,,2026-10-30 10:10 UTC
+dpwithsparklers.com,WooCommerce,3168,open,,not tested,,,,2026-10-29 20:09 UTC
+energizer.com,WooCommerce,136,open,,not tested,,,,2026-10-30 10:15 UTC
+ergoergo.com,WooCommerce,,open,,not tested,,,,2026-10-30 10:16 UTC
+firsteditionsplants.com,WooCommerce,,open,,not tested,,,,2026-10-30 10:20 UTC
+goldeagle.com,WooCommerce,1,open,,not tested,,,,2026-10-30 10:23 UTC
+gooddyeyoung.com,Shopify,,open,,not tested,,,,2026-10-29 18:41 UTC
+healthysolutionsforpets.com,WooCommerce,2,open,,not tested,,,,2026-10-30 10:29 UTC
+hytera.us,WooCommerce,48,open,,not tested,,,,2026-10-30 10:30 UTC
+martinshomeandgarden.com,WooCommerce,,open,,not tested,,,,2026-10-30 10:32 UTC
+maxtracsuspension.com,WooCommerce,1398,open,,not tested,,,,2026-10-29 20:14 UTC
+olympiabuildings.com,WooCommerce,,open,,not tested,,,,2026-10-30 10:34 UTC
+pauladeen.com,WooCommerce,,open,,not tested,,,,2026-10-30 10:35 UTC
+raptorcoatings.com,WooCommerce,39,open,,not tested,,,,2026-10-30 10:38 UTC
+rawznaturalpetfood.com,WooCommerce,,open,,not tested,,,,2026-10-30 10:39 UTC
+rubberband.com,WooCommerce,90,open,,not tested,,,,2026-10-30 10:44 UTC
+silvercrossus.com,WooCommerce,,open,,not tested,,,,2026-10-30 10:46 UTC
+syntheticgrasswarehouse.com,WooCommerce,80,open,,not tested,,,,2026-10-30 10:53 UTC
+theuniqhouse.com,WooCommerce,175,open,,not tested,,,,2026-10-30 10:59 UTC
+thewhizcells.com,WooCommerce,,open,,not tested,,,,2026-10-30 11:00 UTC
+wolfhomeproducts.com,WooCommerce,1,open,,not tested,,,,2026-10-30 11:06 UTC
+www.allbirds.com,Shopify,,open,,not tested,,,,2026-10-29 18:42 UTC

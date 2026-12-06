@@ -1,0 +1,41 @@
+[project]
+name = "botsket"
+version = "0.1.0"
+description = "Product search for AI shopping agents over independent WooCommerce stores, with an agent-checkout verdict per store."
+requires-python = ">=3.12"
+dependencies = [
+    # The MCP protocol for the /mcp endpoint; it also brings Starlette and uvicorn, which serve
+    # the JSON API and the pages, so there is no separate web framework.
+    "mcp>=2.3,<3",
+    "httpx>=0.28",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "mypy>=1.11", "ruff>=0.6"]
+
+[project.scripts]
+botsket = "botsket.__main__:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["botsket*"]
+
+[tool.setuptools.package-data]
+botsket = ["static/*"]
+
+[tool.mypy]
+strict = true
+python_version = "3.12"
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.botsket/search",
+  "title": "Botsket",
+  "description": "Product search over independent US stores, with whether an AI agent can check out at each",
+  "version": "0.1.1",
+  "websiteUrl": "https://botsket.com/",
+  "repository": {
+    "url": "https://github.com/Bearwithme2/botsket",
+    "source": "github",
+    "id": "1485230409"
+  },
+  "icons": [
+    {
+      "src": "https://botsket.com/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://botsket.com/mcp"
+    }
+  ]
+}
