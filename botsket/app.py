@@ -734,6 +734,16 @@ def build(db_path: str, site: str, salt: str = "", own_ips: set[str] | None = No
             return HTMLResponse(pages.not_found(core.site, request.url.path), 404)
         return PlainTextResponse(token.read_text(encoding="utf-8").strip())
 
+    # Listing claims from MCP directories that read the registry (mcptry, Agent Tools).
+    for claim_file in ("mcptry-verify.txt", "agent-tools-verify.txt"):
+
+        @get(f"/.well-known/{claim_file}")
+        async def directory_claim(request: Request, name: str = claim_file) -> Response:
+            token = static / name
+            if not token.is_file():
+                return HTMLResponse(pages.not_found(core.site, request.url.path), 404)
+            return PlainTextResponse(token.read_text(encoding="utf-8").strip())
+
     @get("/llms.txt")
     async def llms_txt(request: Request) -> Response:
         stores, products, crawled = db.totals(core.conn)
