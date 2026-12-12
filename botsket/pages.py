@@ -488,8 +488,8 @@ def search_form(q: str = "", filters: Filters | None = None, store: str | None =
     return (
         '<form class="search" action="/search" method="get" role="search"><div class="row">'
         f'<div class="field">{SEARCH_ICON}'
-        f'<input name="q" value="{escape(q)}" placeholder="Search products, e.g. tealight wicks" '
-        'aria-label="Search products"></div>'
+        f'<input name="q" value="{escape(q)}" '
+        'placeholder="Search products, e.g. leather dog collar" aria-label="Search products"></div>'
         f"<button>Search</button></div>{extra}</form>"
     )
 
@@ -540,7 +540,7 @@ page to the card form, and record what stops it.</p>
 <p>MCP server (Streamable HTTP, no sign-in): <code>{escape(site)}/mcp</code>. Tools:
 <code>search_products</code>, <code>get_offer</code>, <code>get_store</code>.</p>
 <p>Plain HTTP, JSON:</p>
-<pre>GET {escape(site)}/api/search?q=tealight+wicks&amp;max_price=20
+<pre>GET {escape(site)}/api/search?q=leather+dog+collar&amp;max_price=20
 GET {escape(site)}/api/offers/{{store}}/{{product_id}}   (re-checks the live price)
 GET {escape(site)}/api/stores/{{store}}</pre>
 <p class="links"><a href="/openapi.json">OpenAPI</a> <a href="/llms.txt">llms.txt</a>
@@ -882,7 +882,7 @@ def support_page(site: str) -> str:
 days.</p>
 <ul>
   <li><b>Wrong price, stock or link:</b> send the offer id (for example
-  <code>candlewic.com/10001660</code>) or the product link.</li>
+  <code>upco.com/86483</code>) or the product link.</li>
   <li><b>Connecting an assistant:</b> the MCP server is <code>{escape(site)}/mcp</code>
   (Streamable HTTP, no sign-in). See <a href="/llms.txt">llms.txt</a> and
   <a href="/#agents">For agents</a>.</li>

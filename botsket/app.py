@@ -537,7 +537,7 @@ def assemble(
 
     @server.tool(title="Search products", annotations=read_only("Search products"))
     async def search_products(
-        query: Annotated[str, Field(description="What to look for, e.g. 'beeswax tealight wicks'")],
+        query: Annotated[str, Field(description="What to look for, e.g. 'leather dog collar'")],
         max_price: Annotated[float | None, Field(description="Highest price in USD")] = None,
         min_price: Annotated[float | None, Field(description="Lowest price in USD")] = None,
         in_stock_only: bool = True,
@@ -563,7 +563,7 @@ def assemble(
     )
     async def get_offer(
         offer_id: Annotated[
-            str, Field(description="The id from search_products, e.g. 'candlewic.com/10001660'")
+            str, Field(description="The id from search_products, e.g. 'upco.com/86483'")
         ],
     ) -> Offer:
         """Re-check one offer's price and stock with the store right now, and return it."""
@@ -574,7 +574,7 @@ def assemble(
 
     @server.tool(title="Look up a store", annotations=read_only("Look up a store"))
     async def get_store(
-        domain: Annotated[str, Field(description="Store domain, e.g. 'candlewic.com'")],
+        domain: Annotated[str, Field(description="Store domain, e.g. 'upco.com'")],
     ) -> StoreInfo:
         """What Botsket knows about a store, including whether an AI agent can check out there."""
         try:
